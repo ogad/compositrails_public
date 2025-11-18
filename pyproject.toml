@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "compositrail"
+version = "0.0.1"
+authors = [
+  { name="Oliver Driver", email="o.driver22@imperial.ac.uk" },
+]
+description = "Weather system compositing for contrails"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
+]
+
+[tool.hatch.build.targets.wheel]
+      packages = ["src/compositrail"]
